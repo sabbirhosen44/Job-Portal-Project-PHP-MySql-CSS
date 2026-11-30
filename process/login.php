@@ -4,6 +4,7 @@ include '../includes/session.php';
 // login button clicked
 if (isset($_POST['loginbtn'])) {
   $email = $_POST['email'];
+  $email = $conn->real_escape_string($email);
   $password = $_POST['password'];
   $acctype = $_POST['acctype'];
 
